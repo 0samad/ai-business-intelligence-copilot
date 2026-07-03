@@ -1,0 +1,15 @@
+__pycache__
+*.pyc
+*.pyo
+.env
+.env.*
+venv
+.venv
+.git
+.gitignore
+*.md
+*.pdf
+*.parquet
+sample_data
+uploads
+. pytest_cache
